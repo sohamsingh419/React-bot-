@@ -5,23 +5,23 @@ Change these settings as per your need
 
 # ============== BOT SETTINGS ==============
 # Apna Bot Token yahan daalein (BotFather se lein)
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"
+BOT_TOKEN = "8847651304:AAGdkQRL5ox6V8WWg_cZeoX15GgNuNLngqY"
 
 # Admin ka Telegram User ID (Admin panel access ke liye)
-ADMIN_ID = 7126663855  # Apna admin ID yahan daalein
+ADMIN_ID = 7506453299  # Apna admin ID yahan daalein
 
 # ============== CHANNEL SETTINGS ==============
 # Jin channels ko join karna zaroori hai (use krwane se pehle)
 # Format: -100XXXXXXXXXX (channel ID with -100 prefix)
 REQUIRED_CHANNELS = [
-    -1002317376591,  # Channel 1 ID
-    -1002327711543,  # Channel 2 ID
+    -1004344057397,  # Channel 1 ID
+    -1003091951949,  # Channel 2 ID
 ]
 
 # Channel ke invite links (buttons ke liye)
 CHANNEL_LINKS = [
-    "https://t.me/channel1",  # Channel 1 link
-    "https://t.me/channel2",  # Channel 2 link
+    "https://t.me/Globall_X",  # Channel 1 link
+    "https://t.me/lolspot",  # Channel 2 link
 ]
 
 # ============== API SETTINGS ==============
